@@ -2,6 +2,13 @@
   "categories": {
     "projects": [
       {
+        "name": "dosye-tutorial",
+        "title": "Dosye — Tutorial",
+        "path": "projects/dosye-tutorial/",
+        "description": "Dosye: beautiful custom folder icons for Windows and Linux — tutorial, downloads and links.",
+        "date": "2026-12-06"
+      },
+      {
         "name": "prompchu-tutorial",
         "title": "Prompchu — Tutorial e documentação",
         "path": "projects/prompchu-tutorial/",
