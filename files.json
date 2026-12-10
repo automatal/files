@@ -2,6 +2,13 @@
   "categories": {
     "projects": [
       {
+        "name": "nyangif-tutorial",
+        "title": "NyanGIF — Tutorial",
+        "path": "projects/nyangif-tutorial/",
+        "description": "NyanGIF tutorial",
+        "date": "2026-12-10"
+      },
+      {
         "name": "dosye-tutorial",
         "title": "Dosye — Tutorial",
         "path": "projects/dosye-tutorial/",
